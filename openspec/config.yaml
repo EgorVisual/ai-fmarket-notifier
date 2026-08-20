@@ -1,5 +1,15 @@
 schema: spec-driven
 
+context: |
+  Language and localization:
+  - Все OpenSpec-артефакты должны быть написаны на русском языке.
+  - Используй ясный, деловой и технически точный русский язык.
+  - User Story, требования, сценарии, design и задачи пиши на русском.
+  - Сохраняй на английском: имена файлов, пути, change IDs, capability IDs,
+    названия классов, функций, API, библиотек, команд CLI и кодовые примеры.
+  - Технические англоязычные термины допустимы, если русская замена делает
+    требование менее точным или менее понятным.
+
 # Project context (optional)
 # This is shown to AI when creating artifacts.
 # Add your tech stack, conventions, style guides, domain knowledge, etc.
